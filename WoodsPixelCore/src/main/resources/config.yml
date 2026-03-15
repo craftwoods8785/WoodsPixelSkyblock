@@ -1,0 +1,9 @@
+mysql:
+  host: localhost
+  port: 3306
+  database: woodspixel_core
+  username: root
+  password: change_me
+
+minion:
+  production-interval: 60

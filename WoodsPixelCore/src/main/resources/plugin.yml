@@ -1,0 +1,24 @@
+name: WoodsPixelCore
+main: com.woodspixel.skyblockcore.core.WoodsPixelCore
+version: 1.0.0
+api-version: '1.21'
+author: Craftwoods8785
+
+commands:
+  wp:
+    description: Open WoodsPixel Core main menu
+    usage: /wp
+  island:
+    description: Manage your island
+    usage: /island <create|home|invite|kick>
+  player:
+    description: View player profile details
+    usage: /player <stats|skills|coins> [player]
+  minion:
+    description: View your minions
+    usage: /minion <list|levels|storage>
+
+permissions:
+  woodspixel.admin:
+    description: Administrative access to WoodsPixelCore commands.
+    default: op
